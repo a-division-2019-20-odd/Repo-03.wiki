@@ -131,24 +131,6 @@ ii. Power supply system
 
 iii. Dimensions in terms of weight, packing size, packing paper size including thickness and width.
 
-## The major parts of the chocolate wrapping machine are:
-
-i. PLC control system complete with a touch screen for easy display of the control parameters.
-
-ii. Shower lubricant distribution system
-
-iii. Removable oil pallets
-
-iv. Distribution system with conveyor belts, gears, and motors to drive the machine operations.
-
-v. Wrapping system with wrapping disks and pistons for better flexibility.
-
-vi. Feeder system that feeds the machine with the chocolate and the wrapping papers.
-
-vii. Automatic printing system
-
-viii. Automatic sensors and alarming system that improves the safety of the machine.
-
 ## How to Optimize Chocolate Packaging in the Chocolate Foil Wrapping Machine
 
 i. Maintain the machine in good working condition by greasing and cleaning the parts regularly.
