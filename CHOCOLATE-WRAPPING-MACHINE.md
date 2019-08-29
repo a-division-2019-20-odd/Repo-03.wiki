@@ -159,6 +159,15 @@ iii. Having the optimum production data in place at all time for easier referenc
 
 iv. Reducing the downtime of the machine where the machine stays idle by replenishing the supply of raw materials.
 
+# chocolate bar wrapping machine 
+  It is a machine that you can use in packaging chocolate bars in paper aluminum or cardboard wrappers.The machine also hermetically seals the wrappers for the ultimate convenience in storage and use.
+Some of the chocolate bar wrapping machines include:
+1.Chocolate bar fold wrapping machine
+2.Chocolate bar horizontal flow wrapping machine
+3.Chocolate bar cartoning machine
+
+
+
 
 
 
