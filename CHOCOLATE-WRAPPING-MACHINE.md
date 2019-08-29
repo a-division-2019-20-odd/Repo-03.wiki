@@ -13,7 +13,7 @@ chocolate wrapping machines are equipment you can use in packing different types
 
 
 # components of chocolate wrapping machine 
-
+![](http://www.machinepacker.com/uploads/171226/3-1G226100ZS12.jpg)
 # working of chocolate wrapping machine
 
 # ways of packing chocolate
