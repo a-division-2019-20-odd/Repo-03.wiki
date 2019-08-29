@@ -103,14 +103,8 @@ iii. The machine wraps the chocolate with high speed and gives it a wonderful ap
 
 iv. Very low operational costs since it is automatic and you do not need a lot of man power.
 
-
-## The disadvantages of the chocolate foil wrapping machine include:
-
-i. Any small malfunction of the machine can lead to the stoppage of the machine for a long period.
-
-ii. The initial cost of purchase and installation is also high.
-
 Key features of the Chocolate Foil Wrapping machine
+
 The machine features a noxious material for the parts that are in direct contact with the chocolate.
 
 It also has a cam mechanism system that depends on a 3-phase synchronous motor to drive the operations.
@@ -123,21 +117,8 @@ Apart from that, it also has an automatic shower lubrication system.
 
 The main lubricant is oil which you can find in a removable pallet.
 
-As a buyer, you will have to consider the following technical specifications featured in all chocolate foil wrapping machines.
 
-i. Wrapping capacity of the machine
 
-ii. Power supply system
-
-iii. Dimensions in terms of weight, packing size, packing paper size including thickness and width.
-
-## How to Optimize Chocolate Packaging in the Chocolate Foil Wrapping Machine
-
-i. Maintain the machine in good working condition by greasing and cleaning the parts regularly.
-
-ii. Refilling and changing the oil in the oil pallets after some time.
-
-iii. Having the optimum production data in place at all time for easier reference.
 
 iv. Reducing the downtime of the machine where the machine stays idle by replenishing the supply of raw materials.
 
