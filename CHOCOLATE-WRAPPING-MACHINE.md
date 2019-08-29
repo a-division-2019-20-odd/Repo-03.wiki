@@ -14,6 +14,23 @@ chocolate wrapping machines are equipment you can use in packing different types
 
 # components of chocolate wrapping machine 
 ![](http://www.machinepacker.com/uploads/171226/3-1G226100ZS12.jpg)
+
+The major parts of the chocolate wrapping machine are:
+1. PLC control system complete with a touch screen for easy display of the control parameters.
+
+ii. Shower lubricant distribution system
+
+iii. Removable oil pallets
+
+iv. Distribution system with conveyor belts, gears, and motors to drive the machine operations.
+
+v. Wrapping system with wrapping disks and pistons for better flexibility.
+
+vi. Feeder system that feeds the machine with the chocolate and the wrapping papers.
+
+vii. Automatic printing system
+
+viii. Automatic sensors and alarming system that improves the safety of the machine.
 # working of chocolate wrapping machine
 
 # ways of packing chocolate
