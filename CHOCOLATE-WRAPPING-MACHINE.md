@@ -44,4 +44,24 @@ chocolate wrapping machines are equipment you can use in packing different types
 # Stages of wrapping 
 
 ## single stage primary wrapping
-    It involves wrapping the chocolate in one or two packing
+    It involves wrapping the chocolate in one or two packing materials in one operation.you can also identify it as a mono pack.Also you can either use a fold wrapping machine or a horizontal flow wrapping machine
+
+## Two stage primary wrapping
+    the two stages primary wrapping involves the use of two packaging materials.Apart from that,you will pass the chocolate through two consecutive wrapping steps either as multi packs or mono packs 
+   to achieve this,you can use a fold wrapping machine to wrap the chocolate 
+g
+##  Secondary wrapping
+    Secondary wrapping is the wrapping of chocolate materials that already have a primary wrapper around them.The main secondary wrapping materials that you can use include:
+1.OPP or PP film wrapping materials 
+2.Cellphone wrapping materials
+3.paper wrap or a cardboard label
+   In this case,you can either create a multipack or a mono pack 
+The main machines in use are the fold wrapping machines and the horizontal flow wrapping machines
+
+## Tertiary wrapping 
+    The wrapping process involves placing the wrapped chocolates in open or closed carton trays or cartons.You can then seal the cartons with cellphone for extra security of the chocolates.In this case,you will use a cartoning machine 
+  In this case,you will use a cartoning machine
+
+## Final wrapping
+   This is the final stage of packaging before rekeasing the chocolate for dispatch to different locations.It invloves the use of downstream equipment in the production chain such as shipping pallets or cartons.
+  
