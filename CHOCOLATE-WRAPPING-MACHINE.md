@@ -63,5 +63,45 @@ The main machines in use are the fold wrapping machines and the horizontal flow 
   In this case,you will use a cartoning machine
 
 ## Final wrapping
-   This is the final stage of packaging before rekeasing the chocolate for dispatch to different locations.It invloves the use of downstream equipment in the production chain such as shipping pallets or cartons.
-  
+   This is the final stage of packaging before rekeasing the chocolate for dispatch to different locations.It invloves the use of downstream equipment in the production chain such as shipping pallets or cartons. 
+
+## Types of Chocolate Wrapping Machines
+You have the freedom of choosing the type of chocolate wrapping machine of interest.The details on the main types of chocolate wrapping machines are as follows.
+
+## Chocolate Coin Wrapping Machine
+    This is a type of device that you can use in wrapping chocolate that assumes the shape of a coin.You can opt for the modern type of machine which substitutes packing with single chromo paper for colored bristol paper.
+ It has a servo intelligence control system that operates the machine with a lot of ease.It produces very low noise thus making the working environment more comfortable for the operators. It also fully automatic with a direct connection to the chocolate coin production line.The processes of forming, feeding, filling and sealing of the chocolate coins are all automatic. The machine has an industrial touch screen that acts as an interface between you and the machine.The touch screen displays all the parameters and the menu making it easy for you to operate the machine.The machine has sensors that will automatically stop the machine in case of any issues thus enhancing safety.
+
+## The main parts of the chocolate fold wrapping machine are:
+
+i. Folder wrapping equipment for convenient wrapping
+
+ii. Adjustable moulds enabling a flexible wrapping system of different chocolate sizes.
+
+iii. Distribution system with a feeder tubes and conveyer belt, motors and gears to control the speed.
+
+iv. Electric sensor system and machine stopping devices that can detect the presence of wrapping materials.
+
+v. Roll holders
+
+vi. Pneumatic system that assists in the pumping of chocolate through the delivery system
+
+vii. Electrical power system
+
+viii. Automatic PLC control system complete with a touch screen
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
