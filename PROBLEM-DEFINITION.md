@@ -74,7 +74,7 @@ objective|automation
 
 ## Problem definition version 1.2:
 
-The machine should be hygienic and ecofriendly for small scale industry which should be made within 5 weeks of time,should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 2 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourfull  
+The machine should be hygienic and ecofriendly for small scale industry which should be made within 5 weeks of time,should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 2 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourfull the whole project of building the machine should be ubder 5000 rupees 
 
 ## The functions:
 1.the wrapping used should be made of aluminium and foil
@@ -89,4 +89,4 @@ The machine should be hygienic and ecofriendly for small scale industry which sh
 
 ## Problem definition version 1.3
       
-
+the machine should be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.5mm thickness to wrap the chocolates ,the machine should wrap 2 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
