@@ -43,7 +43,7 @@ Sr.No|question|answer of the client
 objective|automation
 
 ## priority wise objective listing
-1.hyiene
+1.hygiene
 
 2.naturefriendly
 
@@ -53,7 +53,10 @@ objective|automation
 
 5.portable
 
-6.colorfull
+6.colourfull
+
+## Problem definition v1.1
+  the machine should be hygienic and naturefreindly for a small scale industry,Should be easy to use for the users.The machine should be portable and colour full 
 
 
 
