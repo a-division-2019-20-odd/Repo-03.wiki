@@ -24,7 +24,7 @@ Sr.No|question|answer of the client
 19|should it be flat or broad|a medium shaped machine
 20|do you just need a beep sound or a light too|light too
 21|in how much time do you need the machine|5 weeks
-## the objectives
+## the objectives:
 
 1.Automation
 
@@ -55,7 +55,7 @@ objective|automation
 
 6.colourfull
 
-## Problem definition version 1.1
+## Problem definition version 1.1:
   the machine should be hygienic and naturefreindly for a small scale industry,Should be easy to use for the users.The machine should be portable and colour full 
 
 ## The constraints 
@@ -70,8 +70,21 @@ objective|automation
 
 5.weight of the machine should be 8 kg
 
-## Problem definition version 1.2
+## Problem definition version 1.2:
 
 The machine should be hygienic and ecofriendly for small scale industry which should be made within 5 weeks of time,should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 2 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourfull  
 
+## The functions:
+1.the wrapping used should be made of aluminium and foil
+
+2.the machine should have a label printer
+
+3.completion of product should be indicated with a beeping light
+
+4.completion of product should be indicated even with a beep sound
+
+5.the input should be touch screen
+
+## Problem definition version 1.3
+      
 
