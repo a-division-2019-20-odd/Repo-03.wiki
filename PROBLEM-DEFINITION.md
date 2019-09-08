@@ -26,5 +26,9 @@ Sr.No|question|answer of the client
 
 ## the objectives
 1.Automation
-2.userfriendly
-3.
+2.Userfriendly
+3.Naturefriendly
+4.Portable
+5.Colorfull
+6.Shape
+
