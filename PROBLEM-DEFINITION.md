@@ -12,4 +12,14 @@ Sr.No|question|answer of the client
 7|At what cost should the machine be manufactured|5000
 8|indication of process completion|beep sound
 9|should the machine be portable|yes
-10|do u need it for a large scale or small scale|small scale
+10|do you need it for a large scale or small scale|small scale
+11|do you need it to run on electricity or battery|both
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
