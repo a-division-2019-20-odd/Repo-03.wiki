@@ -14,12 +14,12 @@ Sr.No|question|answer of the client
 9|should the machine be portable|yes
 10|do you need it for a large scale or small scale|small scale
 11|do you need it to run on electricity or battery|both
-12|
-13|
-14|
-15|
-16|
-17|
-18|
-19|
-20|
+12|the input unit should be manual or touchscreen|touchscreen
+13|the wrap should be how think|0.5mm
+14|should the machine be ecofriendly|yes
+15|should the machine be userfriendly|yes
+16|should the machine be colorfull or mat dark color|mat color
+17|should it print the company label|yes
+18|should it be recodable or not|recodable 
+19|should it be flat or broad|a medium shaped machine
+20|do you just need a beep sound or a light too|light too
