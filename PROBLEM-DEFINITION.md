@@ -36,6 +36,11 @@ Sr.No|question|answer of the client
 
 5.Colorfull
 
-6.Shape
+6.hygiene
+
+Pair-wise comparison chart
+
+
+
 
 
