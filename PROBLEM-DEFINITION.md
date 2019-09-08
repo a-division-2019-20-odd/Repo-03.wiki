@@ -25,10 +25,17 @@ Sr.No|question|answer of the client
 20|do you just need a beep sound or a light too|light too
 
 ## the objectives
+
 1.Automation
+
 2.Userfriendly
+
 3.Naturefriendly
+
 4.Portable
+
 5.Colorfull
+
 6.Shape
+
 
