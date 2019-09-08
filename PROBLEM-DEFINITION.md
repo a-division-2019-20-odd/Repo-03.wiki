@@ -61,9 +61,13 @@ objective|automation
 ## The constraints 
 
 1.the machine should be made within 5 weeks
+
 2.thickness of wraping should be 0.5mm approximately
+
 3.the machine should wrap 2 chocolate per minute
+
 4.the size of the machine should not execeed 1ft*2ft*1ft
+
 5.weight of the machine should be 8 kg
 
 ## Problem definition version 1.2
