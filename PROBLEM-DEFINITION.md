@@ -38,9 +38,22 @@ Sr.No|question|answer of the client
 
 6.hygiene
 
-Pair-wise comparison chart
+## Pair-wise comparison 
+ 
+objective|automation
 
+## priority wise objective listing
+1.hyiene
 
+2.naturefriendly
+
+3.userfriendly
+
+4.userfriendly
+
+5.portable
+
+6.colorfull
 
 
 
