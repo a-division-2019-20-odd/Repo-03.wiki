@@ -70,6 +70,8 @@ objective|automation
 
 5.weight of the machine should be 8 kg
 
+6.the budget of the machine should be 5000
+
 ## Problem definition version 1.2:
 
 The machine should be hygienic and ecofriendly for small scale industry which should be made within 5 weeks of time,should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 2 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourfull  
