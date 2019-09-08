@@ -40,7 +40,7 @@ Sr.No|question|answer of the client
 
 ## Pair-wise comparison 
  
-objective|automation
+objective|
 
 ## priority wise objective listing
 1.hygiene
