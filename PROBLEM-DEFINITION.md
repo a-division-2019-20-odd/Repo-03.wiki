@@ -23,3 +23,8 @@ Sr.No|question|answer of the client
 18|should it be recodable or not|recodable 
 19|should it be flat or broad|a medium shaped machine
 20|do you just need a beep sound or a light too|light too
+
+## the objectives
+1.Automation
+2.userfriendly
+3.
