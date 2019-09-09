@@ -9,7 +9,7 @@ Sr.No|question|answer of the client
 4|what shape of chocolate should it wrap|rectangle
 5|what kind of material should be used to wrap the machine|aluminum and foil
 6|what should be the machine wait|8kg
-7|At what cost should the machine be manufactured|5000
+7|At what cost should the machine be manufactured|5000 rupees
 8|indication of process completion|beep sound
 9|should the machine be portable|yes
 10|do you need it for a large scale or small scale|small scale
@@ -18,9 +18,9 @@ Sr.No|question|answer of the client
 13|the wrap should be how thick|0.5mm
 14|should the machine be ecofriendly|yes
 15|should the machine be userfriendly|yes
-16|should the machine be colorfull or mat dark color|mat color
+16|should the machine be colourfull or dark color|dark colour
 17|should it print the company label|yes
-18|should it be recodable or not|re-codable 
+18|should it be re-codable or not|re-codable 
 19|should it be flat or broad|a medium shaped machine
 20|do you just need a beep sound or a blinking light too|both
 21|in how much time do you need the machine|5 weeks
@@ -81,14 +81,14 @@ wrapping|1|1|1|1|1|1|---
 
 5.weight of the machine should be 8 kg
 
-6.the budget of the machine should be 5000
+6.the budget of the machine should be 5000 rupees
 
 ## Problem definition version 1.2:
 
 The machine should wrap chocolates hygienically and should be ecofriendly for small scale industry which should be made within 5 weeks of time,it should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 2 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourfull the whole project of building the machine should be ubder 5000 rupees 
 
 ## The functions:
-1.the wrapping used should be made of aluminium and foil
+1.the wrapping used should be made of aluminium foil
 
 2.the machine should have a label printer
 
