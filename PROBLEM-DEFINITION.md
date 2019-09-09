@@ -18,7 +18,7 @@ Sr.No|question|answer of the client
 13|the wrap should be how thick|0.5mm
 14|should the machine be ecofriendly|yes
 15|should the machine be userfriendly|yes
-16|should the machine be colourfull or dark color|dark colour
+16|should the machine be colourfull or dark color|colourfull
 17|should it print the company label|yes
 18|should it have a wastage collector |yes
 19|how should be the design of the machine|a modern design
@@ -27,7 +27,7 @@ Sr.No|question|answer of the client
 22|what should be the objective of the machine|wrap the chocolate
 ## the objectives:
 
-1.Automation
+1.Automatic
 
 2.Userfriendly
 
@@ -45,7 +45,7 @@ Sr.No|question|answer of the client
  
 |objective|automation|userfrendly|naturefriendly|portable|colourfull|hygiene|wapping
 |---|---|---|---|----|----|----|---|
-|automation|---|0|0|0|1|0|0
+|automatic|---|0|0|0|1|0|0
 |userfriendly|1|---|0|1|1|0|0
 |naturefriendly|1|1|--|1|1|0|0
 portable|1|0|0|---|1|0|0
@@ -64,7 +64,9 @@ wrapping|1|1|1|1|1|1|---
 
 5.portable
 
-6.colourfull
+6.automatic
+
+7.colourfull
 
 ## Problem definition version 1.1:
   the machine should be hygienic and naturefreindly for a small scale industry,Should be easy to use for the users.The machine should be portable and colour full.The main objective of the machine should be wrapping chocolates
