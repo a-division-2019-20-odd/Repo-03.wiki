@@ -40,7 +40,14 @@ Sr.No|question|answer of the client
 
 ## Pair-wise comparison 
  
-objective|
+|objective|automation|userfrendly|naturefriendly|portable|colourfull|hygiene
+|---|---|---|---|----|----|----|
+|automation|---|0|0|0|1|0
+|userfriendly|1|---|0|1|1|0
+|naturefriendly|1|1|--|1|1|0
+portable|1|0|0|---|1|0
+colourfull|0|0|0|0|---|0
+hygiene|1|1|1|1|1|----
 
 ## priority wise objective listing
 1.hygiene
@@ -49,11 +56,9 @@ objective|
 
 3.userfriendly
 
-4.userfriendly
+4.portable
 
-5.portable
-
-6.colourfull
+5.colourfull
 
 ## Problem definition version 1.1:
   the machine should be hygienic and naturefreindly for a small scale industry,Should be easy to use for the users.The machine should be portable and colour full 
