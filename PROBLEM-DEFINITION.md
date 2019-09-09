@@ -22,7 +22,7 @@ Sr.No|question|answer of the client
 17|should it print the company label|yes
 18|should it be recodable or not|re-codable 
 19|should it be flat or broad|a medium shaped machine
-20|do you just need a beep sound or a light too|light too
+20|do you just need a beep sound or a blinking light too|both
 21|in how much time do you need the machine|5 weeks
 22|what should be the objective of the machine|wrap the chocolate
 ## the objectives:
