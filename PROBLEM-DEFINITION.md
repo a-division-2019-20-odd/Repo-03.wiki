@@ -20,7 +20,7 @@ Sr.No|question|answer of the client
 15|should the machine be userfriendly|yes
 16|should the machine be colourfull or dark color|dark colour
 17|should it print the company label|yes
-18|should it |
+18|should it have a wastage collector |yes
 19|should it be flat or broad|a medium shaped machine
 20|do you just need a beep sound or a blinking light too|both
 21|in how much time do you need the machine|5 weeks
