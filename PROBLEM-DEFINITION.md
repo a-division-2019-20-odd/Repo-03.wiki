@@ -5,7 +5,7 @@ Sr.No|question|answer of the client
 -------|-------|------
 1|should the machine be automatic|yes
 2|how many chocolate should it wrap per minute|2
-3|what should be the dimensions of the machine|
+3|what should be the dimensions of the machine|1ft*2ft*1ft
 4|what shape of chocolate should it wrap|rectangle
 5|what kind of material should be used to wrap the machine|aluminum and foil
 6|what should be the machine wait|10kg
