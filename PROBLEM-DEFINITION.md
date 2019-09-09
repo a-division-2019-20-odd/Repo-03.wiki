@@ -15,12 +15,12 @@ Sr.No|question|answer of the client
 10|do you need it for a large scale or small scale|small scale
 11|do you need it to run on electricity or battery|both
 12|the input unit should be manual or touchscreen|touchscreen
-13|the wrap should be how think|0.5mm
+13|the wrap should be how thick|0.5mm
 14|should the machine be ecofriendly|yes
 15|should the machine be userfriendly|yes
 16|should the machine be colorfull or mat dark color|mat color
 17|should it print the company label|yes
-18|should it be recodable or not|recodable 
+18|should it be recodable or not|re-codable 
 19|should it be flat or broad|a medium shaped machine
 20|do you just need a beep sound or a light too|light too
 21|in how much time do you need the machine|5 weeks
