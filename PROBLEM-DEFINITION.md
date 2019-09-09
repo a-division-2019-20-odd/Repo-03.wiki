@@ -7,7 +7,7 @@ Sr.No|question|answer of the client
 2|how many chocolate should it wrap per minute|10
 3|what should be the dimensions of the machine|1ft*2ft*1ft
 4|what shape of chocolate should it wrap|rectangle
-5|what kind of material should be used to wrap the machine|aluminum and foil
+5|what kind of material should be used to wrap the machine|aluminum foil
 6|what should be the machine wait|8kg
 7|At what cost should the machine be manufactured|5000 rupees
 8|indication of process completion|beep sound
@@ -99,6 +99,8 @@ The machine should wrap chocolates hygienically and should be ecofriendly for sm
 
 5.the input should be touch screen
 
+6.It should have a wastage collector
+
 ## Problem definition version 1.3
       
-the machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.5mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
+the machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.5mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light and should have a wastage collector.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
