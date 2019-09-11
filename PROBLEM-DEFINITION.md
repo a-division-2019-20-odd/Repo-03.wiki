@@ -5,17 +5,17 @@ Sr.No|question|answer of the client
 -------|-------|------
 1|Should the machine be automatic or semi-automatic|semi-automatic
 2|How many chocolate should it wrap per minute|10
-3|What should be the dimensions of the machine|1ft*2ft*1ft
+3|What should be the dimensions of the machine|1ftx2ftx1ft
 4|What shape of chocolate should it wrap|rectangle
 5|What kind of material should be used to wrap the machine|aluminum foil
-6|What should be the machine wait|8kg
+6|What should be the machine wait|Around 8kg
 7|At what cost should the machine be manufactured|5000 rupees
 8|Indication of process completion|beep sound
 9|Should the machine be portable|yes
 10|Do you need it for a large scale or small scale|small scale
 11|Do you need it to run on electricity or battery|both
 12|The input unit should be manual or touchscreen|touchscreen
-13|The wrap should be how thick|0.5mm
+13|The wrap should be how thick|0.15mm
 14|Should the machine be ecofriendly|yes
 15|Should the machine be userfriendly|yes
 16|Should the machine be colourfull or dark color|colourfull
@@ -75,20 +75,20 @@ Wrapping|1|1|1|1|1|1|---
 
 1.The machine should be made within 5 weeks
 
-2.Thickness of wraping should be 0.5mm approximately
+2.Thickness of the wraper should be 0.15mm approximately
 
 3.The machine should wrap 10 chocolate per minute
 
-4.The size of the machine should not execeed 1ft*2ft*1ft
+4.The size of the machine should not exceed 1ftx2ftx1ft
 
-5.Weight of the machine should be 8 kg
+5.Weight of the machine should be around 8 kg
 
 6.The budget of the machine should be 5000 rupees
 
 ## Problem definition version 1.2:
 
-The machine should wrap chocolates hygienically and should be ecofriendly for small scale industry which should be made within 5 weeks of time,it should be easy to use with a wrapping thickness of 0.5mm approximately,the machine should wrap 
- 10 chocolate per minute.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,should weigh 8 kg and should be colourful the whole project of building the machine should be ubder 5000 rupees 
+The machine should wrap chocolates hygienically and should be ecofriendly for small scale industry which should be made within 5 weeks of time,it should be easy to use with a wrapping thickness of 0.15mm approximately,the machine should wrap 
+ 10 chocolate per minute.The machine should be portable and should not exceed the dimension 1ftx2ftx1ft,should weigh around 8 kg and should be colourful the whole project of building the machine should be under 5000 rupees 
 
 ## The functions:
 1.The wrapping used should be made of aluminium foil
@@ -105,4 +105,4 @@ The machine should wrap chocolates hygienically and should be ecofriendly for sm
 
 ## Problem definition version 1.3
       
-The machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.5mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 1ft*2ft*1ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light and should have a wastage collector.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
+The machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.15mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 1ftx2ftx1ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light and should have a wastage collector.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
