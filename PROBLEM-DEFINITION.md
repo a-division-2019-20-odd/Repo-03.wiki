@@ -15,7 +15,7 @@ Sr.No|question|answer of the client
 10|Do you need it for a large scale or small scale|small scale
 11|Do you need it to run on electricity or battery|both
 12|The input unit should be manual or touchscreen|touchscreen
-13|The wrap should be how thick|0.15mm
+13|The wrap should be how thick|0.015mm
 14|Should the machine be ecofriendly|yes
 15|Should the machine be userfriendly|yes
 16|Should the machine be colourfull or dark color|colourfull
