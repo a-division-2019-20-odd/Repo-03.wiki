@@ -43,9 +43,9 @@ Sr.No|question|answer of the client
 
 ## Pair-wise comparison 
  
-|Objective|Automation|Userfrendly|Naturefriendly|Portable|Colourful|Hygiene|Wrapping|Total|
+|Objective|Semi-Automation|Userfrendly|Naturefriendly|Portable|Colourful|Hygiene|Wrapping|Total|
 |---|---|---|---|----|----|----|---|---|
-|Automatic|---|0|0|0|1|0|0|1
+|Semi-Automatic|---|0|0|0|1|0|0|1
 |Userfriendly|1|---|0|1|1|0|0|3
 |Naturefriendly|1|1|--|1|1|0|0|4
 Portable|1|0|0|---|1|0|0|2
@@ -64,9 +64,9 @@ Wrapping|1|1|1|1|1|1|---|6
 
 5.Portable
 
-6.Automatic
+6.Semi-Automatic
 
-7.Colourful
+7.Colourfull
 
 ## Problem definition version 1.1:
   The machine should be hygienic and naturefreindly for a small scale industry,Should be easy to use for the users.The machine should be portable and colour full.The main objective of the machine should be wrapping chocolates
