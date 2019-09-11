@@ -73,11 +73,11 @@ Wrapping|1|1|1|1|1|1|---|6
 
 ## The constraints 
 
-1.The machine should be made within 5 weeks
+1.The machine should be made within 2 months
 
-2.Thickness of the wraper should be 0.15mm approximately
+2.Thickness of the wraper should be 0.015mm approximately
 
-3.The machine should wrap 10 chocolate per minute
+3.The machine must wrap 10 chocolate per minute
 
 4.The size of the machine should not exceed 1ftx2ftx1ft
 
