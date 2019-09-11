@@ -43,15 +43,15 @@ Sr.No|question|answer of the client
 
 ## Pair-wise comparison 
  
-|Objective|Automation|Userfrendly|Naturefriendly|Portable|Colourful|Hygiene|Wrapping
-|---|---|---|---|----|----|----|---|
-|Automatic|---|0|0|0|1|0|0
-|Userfriendly|1|---|0|1|1|0|0
-|Naturefriendly|1|1|--|1|1|0|0
-Portable|1|0|0|---|1|0|0
-Colourfull|0|0|0|0|---|0|0
-Hygiene|1|1|1|1|1|----|0
-Wrapping|1|1|1|1|1|1|---
+|Objective|Automation|Userfrendly|Naturefriendly|Portable|Colourful|Hygiene|Wrapping|Total|
+|---|---|---|---|----|----|----|---|---|
+|Automatic|---|0|0|0|1|0|0|1
+|Userfriendly|1|---|0|1|1|0|0|3
+|Naturefriendly|1|1|--|1|1|0|0|4
+Portable|1|0|0|---|1|0|0|2
+Colourfull|0|0|0|0|---|0|0|0
+Hygiene|1|1|1|1|1|----|0|5
+Wrapping|1|1|1|1|1|1|---|6
 ## priority wise objective listing
 
 1.Wrapping
