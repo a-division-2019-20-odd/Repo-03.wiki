@@ -26,6 +26,7 @@ Sr.No|question|answer of the client
 21|In how much time do you need the machine|5 weeks
 22|What should be the objective of the machine|wrap the chocolate
 23|what type of wrapping to be done|banding wrapping
+24|in one cycle how many chocolates should it wrap|45
 ## The objectives:
 
 1.Semi-Automatic
@@ -86,7 +87,9 @@ Wrapping|1|1|1|1|1|1|---|6
 
 6.The budget of the machine should not exceed 5000 rupees
 
-7.In a cycle  it should wrap atleast one chocolate 
+7.In a cycle  it should wrap atleast 45 chocolate
+ 
+8.At a moment it should wrap one chocolate
 
 ## Problem definition version 1.2:
 
