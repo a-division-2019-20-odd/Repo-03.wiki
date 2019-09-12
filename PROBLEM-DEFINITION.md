@@ -93,7 +93,7 @@ Wrapping|1|1|1|1|1|1|---|6
 
 ## Problem definition version 1.2:
 
-The machine should wrap chocolates hygienically and should be ecofriendly for small scale industry which should be made within 5 weeks of time,it should be easy to use with a wrapping thickness of 0.15mm approximately,the machine should wrap 
+The machine should wrap chocolates hygienically and should be ecofriendly for small scale industry which should be made within 5 weeks of time,it should be easy to use with a wrapping thickness of 0.15mm approximately,one chocolate per moment the machine should wrap 
  10 chocolate per minute.The machine should be portable and should not exceed the dimension 2ftx2ftx2ft,should weigh around 8 kg and should be colourful the whole project of building the machine should be under 5000 rupees 
 
 ## The functions:
