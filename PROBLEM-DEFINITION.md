@@ -102,7 +102,9 @@ The machine should wrap chocolates hygienically and should be ecofriendly for sm
 
 5.The input should be touch screen
 
-6.It should have a wastage collector
+6.the banding should be done by  the machine
+
+7.It should have a wastage collector
 
 ## Problem definition version 1.3
       
