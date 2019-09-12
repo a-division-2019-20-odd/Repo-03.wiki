@@ -106,6 +106,8 @@ The machine should wrap chocolates hygienically and should be ecofriendly for sm
 
 7.It should have a wastage collector
 
+the machine should sense the chocolate
+
 ## Problem definition version 1.3
       
-The machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user.The machine should use aluminium foils of 0.15mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 2ftx2ftx2ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light and should have a wastage collector and also a storage unit.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
+The machine should mainly wrap chocolates be hygienic and nature friendly for small scale industry,should be easy to use and work on touch screen mechanism for the user,the machine should sense the chocolate The machine should use aluminium foils of 0.15mm thickness to wrap the chocolates ,the machine should wrap 10 chocolates per minute and should even print a label on the wrapping.The machine should be portable and should not exceed the dimension 2ftx2ftx2ft,the machine should way around 8 kg.The completion of the wrapping process should be indicated with a beep sound and a blinking light and should have a wastage collector and also a storage unit.The whole project of machine should be under a budget of 5000 rupees and should be completed within 5 weeks
