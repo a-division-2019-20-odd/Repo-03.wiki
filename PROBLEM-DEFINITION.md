@@ -106,7 +106,9 @@ The machine should wrap chocolates hygienically and should be ecofriendly for sm
 
 7.It should have a wastage collector
 
-the machine should sense the chocolate
+8.the machine should sense the chocolate
+
+
 
 ## Problem definition version 1.3
       
