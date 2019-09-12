@@ -25,7 +25,7 @@ Sr.No|question|answer of the client
 20|Do you just need a beep sound or a blinking light too|both
 21|In how much time do you need the machine|5 weeks
 22|What should be the objective of the machine|wrap the chocolate
-23|what type of wrapping to be done|twist wrapping
+23|what type of wrapping to be done|banding wrapping
 ## The objectives:
 
 1.Semi-Automatic
