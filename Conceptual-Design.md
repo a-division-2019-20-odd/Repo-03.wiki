@@ -8,3 +8,7 @@ sr no|input|output
 1|electrical energy|light and sound energy
 2|material:chocolate and wrapping foil|wrapped chocolate
 3|data input:program to run and function|work performed by the machine on the command
+ 
+# Black box model:
+
+
