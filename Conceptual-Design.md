@@ -1,1 +1,1 @@
-# Function Tree
+# Functional Tree
