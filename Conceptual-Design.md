@@ -1,2 +1,10 @@
 # Problem defination
 Design a semi-automatic Chocolate Wrapping Machine which is should wrap the chocolate with the provided foil,is User-friendly. The size must not exceed of 2ftx2fx2ft feet.Moreover the machine should be ecofriendly. The machine should be able to sense the chocolate . It should run on electricity. Machine should approximately wrap 10 chocolates per minute.Its weight should not exceed 8 kg,should indicate complition of wrapping process with a beeping sound as well as a flashing light.should be portable and must be safe and durebale.
+
+# Version 2.2
+
+sr no|input|output
+|...|...|...|
+1|electrical energy|light and sound energy
+2|material:chocolate and wrapping foil|wrapped chocolate
+3|data input:program to run and function|work performed by the machine on the command
