@@ -11,4 +11,22 @@ sr no|input|output
  
 ## Black box model:
 
+## Version 2.3
+### listing the function
+s.r no |function
+1|supplying chocolate and wrapping foil
+2|accepting the input and sensing the chocolate
+3|wrapping the chocolate
+4|indicating the completion process
+5|moving the wrapped chocolates into storage unit
 
+## Function tree
+
+
+## Glass box
+
+
+## morphological chart
+|sr no|function|means 1|means 2|means 3|menas 4
+|....|.........|.......|......|.......|........|
+1|
