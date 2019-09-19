@@ -28,5 +28,5 @@ s.r no |function
 
 ## morphological chart
 |sr no|function|means 1|means 2|means 3|menas 4
-|....|.........|.......|......|.......|........|
+-------|-------|------|-----|----|----
 1|
