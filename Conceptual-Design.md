@@ -4,7 +4,7 @@ Design a semi-automatic Chocolate Wrapping Machine which is should wrap the choc
 ## Version 2.2
 
 S.r no|input|output
-...|...|...
+-------|-------|------
 1|electrical energy|light and sound energy
 2|material:chocolate and wrapping foil|wrapped chocolate
 3|data input:program to run and function|work performed by the machine on the command
