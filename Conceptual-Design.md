@@ -29,4 +29,5 @@ s.r no |function
 ## morphological chart
 |sr no|function|means 1|means 2|means 3|menas 4
 -------|-------|------|-----|----|----
-1|
+1|introducing the chocolate|manually|robotic arms|conveyor belt|
+2|
