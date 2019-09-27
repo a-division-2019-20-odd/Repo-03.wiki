@@ -10,7 +10,7 @@ S.r no|input|output
 3|data input:program to run and function|work performed by the machine on the command
  
 ## Black box model:
-
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(3).png?raw=true)
 ## Version 2.3
 ### listing the function
 s.r no |function
