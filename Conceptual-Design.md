@@ -30,4 +30,6 @@ s.r no |function
 |sr no|function|means 1|means 2|means 3|menas 4
 -------|-------|------|-----|----|----
 1|introducing the chocolate|manually|robotic arms|conveyor belt|
-2|
+2|sensing the chocolate|beep|manually|lighting|buzzer|
+3|wrapping the chocolate|glue|sealing|folding|
+4|
