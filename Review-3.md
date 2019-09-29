@@ -29,6 +29,20 @@ Total|0|13|29|35|
 # Justification
 Design No|Objectives|Score given|Justification|
 ----|----|----|----|
-1|SEMI-AUTOMATIC|0|the chocolates are being introduced by humans|
-    |NATUREFRIENDLY|0|as the wrapper is made up of degredable plastic|
+1|DATUM|DATUM|DATUM|
+2|SEMI-AUTOMATIC|6|chocolates are inserted manually|
+2|NATUREFRIENDLY|-18|chocolates are wrapped by plastic| 
+2|PORTABLE|8|it can be easily moved from one place to another|
+2|WRAPPING THE CHOCOLATES|10|wrapping is done by sealing the ends of chocolates through heating|
+2|COST|7|machine runs by batteries|
+3|SEMI-AUTOMATIC|6|chocolates are inserted manually|
+3|NATUREFRIENDLY|18|aluminium foil is used for wrapping|
+3|PORTABLE|8|it can be easily moved from one place to another|
+3|WRAPPING THE CHOCOLATES|-10|wrapping is done by glue ,if glue leaks then the chocolates get a bad taste|
+3|COST|7|machine is run by electricity|
+4|SEMI-AUTOMATIC|6|chocolates are inserted manually|
+4|NATUREFRIENDLY|18|aluminium foil is used for wrapping|
+4|PORTABLE|8|it can be easily moved from one place to another|
+4|WRAPPING THE CHOCOLATES|10|wrapping is done by sealing the ends of chocolates through heating|
+4|COST|-7|machine runs by electricity ,thus it increases the cost by heating|
  
