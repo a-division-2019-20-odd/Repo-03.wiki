@@ -1,1 +1,1 @@
-# Pugh chart
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/IMG-20190929-WA0043.jpg)# Pugh chart
