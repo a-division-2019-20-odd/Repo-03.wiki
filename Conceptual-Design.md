@@ -37,4 +37,7 @@ s.r no |function
 3|type of wrapping input|keyboard|touchscreen
 4|wrapping process being done|dc motor|arms|
 5|sealing the wrapper of the chocolate|glue|sealing|folding|
-|
+6|moving of wrapped chocolate to storage|belt|robotic arms|manually
+7|Full storage indication|light|sound|pausing of production
+8|removal|manually|belt
+
