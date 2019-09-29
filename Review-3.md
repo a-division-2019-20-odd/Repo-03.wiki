@@ -21,8 +21,8 @@ objectives|design idea 1|design idea 2|design idea 3|design idea 4|
 Semi-automatic|Datum|+|+|+|
 Naturefriendly|Datum|--|++|++|
 Portable|Datum|+|+|+|
-Wrapping the chocolate|Datum|+|-|
-cost|Datum|+|-|-|
+Wrapping the chocolate|Datum|+|-|+|
+cost|Datum|+|+|-|
 +score|0|
 -score|0|
 Total|0|
