@@ -30,5 +30,5 @@ Total|0|13|29|35|
 Design No|Objectives|Score given|Justification|
 ----|----|----|----|
 1|SEMI-AUTOMATIC|0|the chocolates are being introduced by humans|
-|NATUREFRIENDLY|0|as the wrapper is made up of degredable plastic|
+ |NATUREFRIENDLY|0|as the wrapper is made up of degredable plastic|
  
