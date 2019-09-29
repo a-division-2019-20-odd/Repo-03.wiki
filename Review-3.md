@@ -54,14 +54,20 @@ Design No|Objectives|Score given|Justification|
 1. Sensing 
 1. Wrapping
 1. Sealing
-1. Storing the wrapped chocolates
+1. Indication of storage full
 # Functional tree v/s Component hierarchy
 # System interaction table
 Sr.no|User interaction|System behavior|
 ----|----|----|
 1|Switching on machine|conveyor belt starts rotating |
 2|Giving the input by manually|accepting the input |
-3|-------|sen 
+3|-------|sensing the chocolate by lights turning on and beep sound|
+4|-------|wrapping the chocolate|
+5|-------|cutting the partially wrapped chocolates|
+6|-------|sealing the chocolates|
+7|-------|wrapped chocolates are passed into the storage unit|
+8|-------|indicating that storage unit is full by beep sound|
+9|collecting the wrapped chocolates|cycle continues|
 
 
  
