@@ -47,4 +47,5 @@ Design No|Objectives|Score given|Justification|
 4|COST|-7|machine runs by electricity ,thus it increases the cost by heating|
 # Selected design 
 # Function tree
+
  
