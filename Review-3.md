@@ -23,6 +23,6 @@ Naturefriendly|Datum|--|++|++|
 Portable|Datum|+|+|+|
 Wrapping the chocolate|Datum|+|-|+|
 cost|Datum|+|+|-|
-+score|0|
--score|0|
-Total|0|
++score|0|31|39|42|
+-score|0|-18|-10|-7|
+Total|0|13|29|35|
