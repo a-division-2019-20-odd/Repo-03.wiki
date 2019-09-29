@@ -45,5 +45,5 @@ Design No|Objectives|Score given|Justification|
 4|PORTABLE|8|it can be easily moved from one place to another|
 4|WRAPPING THE CHOCOLATES|10|wrapping is done by sealing the ends of chocolates through heating|
 4|COST|-7|machine runs by electricity ,thus it increases the cost by heating|
-# thus the selected design is design number 4
+# selected design 
  
