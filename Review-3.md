@@ -26,3 +26,9 @@ cost|Datum|+|+|-|
 +score|0|31|39|42|
 -score|0|-18|-10|-7|
 Total|0|13|29|35|
+# Justification
+Design No|Objectives|Score given|Justification|
+----|----|----|----|
+1|SEMI-AUTOMATIC|0|the chocolates are being introduced by humans|
+|NATUREFRIENDLY|0|as the wrapper is made up of degredable plastic|
+ 
