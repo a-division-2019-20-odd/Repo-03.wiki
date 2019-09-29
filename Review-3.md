@@ -51,10 +51,10 @@ Design No|Objectives|Score given|Justification|
 # Function tree
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
 # Identified list of sub systems
-1 Sensing 
-2 Wrapping
-3 Sealing
-4 Storing the wrapped chocolates
+1.  1 Sensing 
+1.  2 Wrapping
+1.  3 Sealing
+1.  4 Storing the wrapped chocolates
 
 
  
