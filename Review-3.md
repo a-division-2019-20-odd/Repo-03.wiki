@@ -55,6 +55,13 @@ Design No|Objectives|Score given|Justification|
 1. Wrapping
 1. Sealing
 1. Storing the wrapped chocolates
+# Functional tree v/s Component hierarchy
+# System interaction table
+Sr.no|User interaction|System behavior|
+----|----|----|
+1|Switching on machine|conveyor belt starts rotating |
+2|Giving the input by manually|accepting the input |
+3|-------|sen 
 
 
  
