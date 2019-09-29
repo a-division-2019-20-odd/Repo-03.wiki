@@ -27,7 +27,7 @@ s.r no |function
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
 
 ## Glass box
-
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(8).png?raw=true)
 
 ## morphological chart
 |sr no|function|means 1|means 2|means 3|menas 4
