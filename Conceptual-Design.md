@@ -14,12 +14,15 @@ S.r no|input|output
 ## Version 2.3
 ### listing the function
 s.r no |function
+---|----------
 1|supplying chocolate and wrapping foil
 2|accepting the input and sensing the chocolate
-3|wrapping the chocolate
-4|indicating the completion process
-5|moving the wrapped chocolates into storage unit
-
+3|dropping the chocolate on the conver belt
+4|dropping wrapper on it
+5|wrapping process of the chocolate 
+6|indicating the completion process by blinking light and beeping sound
+7|moving the wrapped chocolates into storage unit
+8|digital input
 ## Function tree
 
 
@@ -31,5 +34,7 @@ s.r no |function
 -------|-------|------|-----|----|----
 1|introducing the chocolate|manually|robotic arms|conveyor belt|
 2|sensing the chocolate|beep|manually|lighting|buzzer|
-3|wrapping the chocolate|glue|sealing|folding|
-4|
+3|type of wrapping input|keyboard|touchscreen
+4|wrapping process being done|dc motor|arms|
+5|sealing the wrapper of the chocolate|glue|sealing|folding|
+|
