@@ -47,6 +47,7 @@ Design No|Objectives|Score given|Justification|
 4|COST|-7|machine runs by electricity ,thus it increases the cost by heating|
 # Selected design 
 # Function tree
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(1).png)
 # Identified list of sub systems
 1. Sensing 
 1. Wrapping
