@@ -46,10 +46,7 @@ Design No|Objectives|Score given|Justification|
 4|WRAPPING THE CHOCOLATES|10|wrapping is done by sealing the ends of chocolates through heating|
 4|COST|-7|machine runs by electricity ,thus it increases the cost by heating|
 # Selected design 
-# Glass box
-![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(8).png?raw=true)
 # Function tree
-![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
 # Identified list of sub systems
 1. Sensing 
 1. Wrapping
