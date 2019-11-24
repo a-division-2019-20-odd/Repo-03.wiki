@@ -24,3 +24,5 @@ Conveyor belt
 ## Subsystem 4 
 Storage unit
 ## Entire system
+# Bill Of Material of entire system
+# Motor sizing and battery sizing of the system
