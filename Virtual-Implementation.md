@@ -1,5 +1,8 @@
 # Image of 3D modeling
-## Sub system 1
-## Sub system 2
-## Sub system 3
-## Sub system 4 
+## Subsystem 1
+## Subsystem 2
+## Subsystem 3
+## Subsystem 4 
+# Circuit diagram of each sub system
+## Subsystem 2
+## Subsystem 3
