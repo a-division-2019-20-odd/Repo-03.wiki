@@ -2,6 +2,7 @@
 Storage unit
 # Fabrication plan
 Sr no.|Material|Quantity|
+...|...|...|
 1|Foam sheet of 5mm (1`*2`)|1|
 2|L-clamp half inche|10|
 3|M5 nuts n bolts(10mm)|20|
