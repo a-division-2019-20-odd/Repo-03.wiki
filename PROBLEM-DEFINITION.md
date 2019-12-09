@@ -83,7 +83,7 @@ Wrapping|1|1|1|1|1|1|---|6
 
 4.The size of the machine should not exceed 2ftx2ftx2ft
 
-5.Weight of the machine should not exceed 8 kg
+5.Weight of the machine should not exceed 3 kg
 
 6.The budget of the machine should not exceed 5000 rupees
 
