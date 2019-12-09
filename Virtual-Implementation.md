@@ -1,6 +1,7 @@
 # Image of 3D modeling
 ## Subsystem 1
 Input of chocolates
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(16).png)
 ## Subsystem 2
 Wrapping of chocolates
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(11).png)
