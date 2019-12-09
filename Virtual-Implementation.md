@@ -6,6 +6,7 @@ Wrapping of chocolates
 ## Subsystem 3
 Conveyor belt 
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(15).png)
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(14).png)
 ## Subsystem 4 
 Storage unit
 ## Assembly of entire system
