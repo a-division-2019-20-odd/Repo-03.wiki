@@ -8,7 +8,7 @@ Sr.No|question|answer of the client
 3|What should be the dimensions of the machine|2ftx2ftx2ft
 4|What shape of chocolate should it wrap|rectangle
 5|What kind of material should be used to wrap the machine|aluminum foil
-6|What should be the machine wait|Around 8kg
+6|What should be the machine wait|Around 3kg
 7|At what cost should the machine be manufactured|5000 rupees
 8|Indication of process completion|beep sound
 9|Should the machine be portable|yes
