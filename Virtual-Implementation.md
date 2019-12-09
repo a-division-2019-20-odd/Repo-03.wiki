@@ -10,6 +10,7 @@ Conveyor belt
 ## Subsystem 4 
 Storage unit
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(13).png)
+https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(12).png
 ## Assembly of entire system
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(9).png)
 # Circuit diagram of each sub system
