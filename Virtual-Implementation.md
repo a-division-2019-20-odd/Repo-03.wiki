@@ -8,6 +8,7 @@ Conveyor belt
 ## Subsystem 4 
 Storage unit
 ## Assembly of entire system
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(9).png)
 # Circuit diagram of each sub system
 ## Subsystem 2
 Wrapping of chocolates
