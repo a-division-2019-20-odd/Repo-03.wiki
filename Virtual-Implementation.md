@@ -3,6 +3,7 @@
 Input of chocolates
 ## Subsystem 2
 Wrapping of chocolates
+![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(11).png)
 ## Subsystem 3
 Conveyor belt 
 ![](https://github.com/a-division-2019-20-odd/Repo-03/blob/master/Screenshot%20(15).png)
